@@ -7,7 +7,7 @@ I'm a web developer. I build websites and web apps with Next.js, TypeScript and 
 **Tools I use**
 - **Frontend:** Next.js, React, TypeScript, Tailwind CSS
 - **Web platforms:** Webflow, Astro
-- **Testing:** Playwright, Vitest
+- **Testing:** Playwright
 - **AI-assisted development:** Claude Code, Codex, Cursor
 
 I use AI to move faster, and I review and test the code before it ships.
