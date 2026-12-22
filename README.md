@@ -11,5 +11,3 @@ I'm a web developer. I build websites and web apps with Next.js, TypeScript and 
 - **AI-assisted development:** Claude Code, Codex, Cursor
 
 I use AI to move faster, and I review and test the code before it ships.
-
-Most of my client work is in private repos. I'm happy to walk you through it.
